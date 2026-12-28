@@ -1,0 +1,22 @@
+[
+ {"instruction": "print goodnight moon", "response": "print('goodnight moon')"},
+ {"instruction": "swap the first and last item of a list", "response": "items[0], items[-1] = items[-1], items[0]"},
+ {"instruction": "count the digits in a string", "response": "count = sum(c.isdigit() for c in text)"},
+ {"instruction": "convert kilometers to miles", "response": "miles = km * 0.621371"},
+ {"instruction": "define a function that returns the cube of a number", "response": "def cube(n):\n    return n ** 3"},
+ {"instruction": "print the numbers from 5 down to 1", "response": "for i in range(5, 0, -1):\n    print(i)"},
+ {"instruction": "get every third element of a list", "response": "result = items[::3]"},
+ {"instruction": "check if a year is a leap year", "response": "def is_leap(year):\n    return year % 4 == 0 and (year % 100 != 0 or year % 400 == 0)"},
+ {"instruction": "make a dictionary of squares from 1 to 4", "response": "squares = {n: n * n for n in range(1, 5)}"},
+ {"instruction": "calculate the area of a triangle", "response": "area = base * height / 2"},
+ {"instruction": "remove negative numbers from a list", "response": "result = [n for n in numbers if n >= 0]"},
+ {"instruction": "find the longest word in a sentence", "response": "longest = max(sentence.split(), key=len)"},
+ {"instruction": "check if two words are anagrams", "response": "def is_anagram(a, b):\n    return sorted(a) == sorted(b)"},
+ {"instruction": "subtract 8 from 30", "response": "result = 30 - 8"},
+ {"instruction": "join a list of words with dashes", "response": "text = '-'.join(words)"},
+ {"instruction": "print each key of a dictionary in sorted order", "response": "for key in sorted(my_dict):\n    print(key)"},
+ {"instruction": "define a class for a bank account", "response": "class BankAccount:\n    def __init__(self):\n        self.balance = 0"},
+ {"instruction": "find the product of all numbers in a list", "response": "product = 1\nfor n in numbers:\n    product *= n"},
+ {"instruction": "count words that start with a capital letter", "response": "count = sum(w[0].isupper() for w in words)"},
+ {"instruction": "write a function that clamps a value between two limits", "response": "def clamp(value, low, high):\n    return max(low, min(value, high))"}
+]
