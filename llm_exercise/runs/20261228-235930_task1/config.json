@@ -1,0 +1,42 @@
+{
+  "args": {
+    "seed": 0,
+    "device": "auto",
+    "add_samples": 20,
+    "code_samples": 5,
+    "code_tokens": 160,
+    "add_tokens": 32,
+    "pretrain": "C:\\Users\\keita\\deep-learning-from-scratch-6\\codebot\\model_pretrain.pt",
+    "sft": "C:\\Users\\keita\\deep-learning-from-scratch-6\\codebot\\model_sft.pt",
+    "grpo": "C:\\Users\\keita\\deep-learning-from-scratch-6\\codebot\\model_grpo.pt"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "os": "Windows-10-10.0.26300-SP0",
+    "torch": "2.16.0+cu132",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 2080 SUPER",
+    "git_commit": "76033041eb18c494a3ac44ab52963cdc2a793439",
+    "git_uncommitted_changes": false,
+    "command": "llm_exercise/task1_evaluate.py"
+  },
+  "prompt_format": {
+    "指示": "### Instruction:\n{指示}\n\n### Response:\n",
+    "続き": "<|endoftext|>\n{def の行}\n",
+    "足し算（補助）": "{a}+{b}="
+  },
+  "models": {
+    "pretrain": {
+      "file": "C:\\Users\\keita\\deep-learning-from-scratch-6\\codebot\\model_pretrain.pt",
+      "sha256": "3e32e4103c5d58a89bed032b2c497e86eb26c58dd0ca42eeef7565d5910a3ecb"
+    },
+    "sft": {
+      "file": "C:\\Users\\keita\\deep-learning-from-scratch-6\\codebot\\model_sft.pt",
+      "sha256": "8d3f09b5737e0fbd27c25e337e0f69373ff29e1c2aecf24c1323ca41a8354f14"
+    },
+    "grpo": {
+      "file": "C:\\Users\\keita\\deep-learning-from-scratch-6\\codebot\\model_grpo.pt",
+      "sha256": "e89848d846fe1a8bac5651dfac0c454685f401addbaaf340cf6ac8e9d939832d"
+    }
+  }
+}
